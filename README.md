@@ -6,6 +6,7 @@ colorTo: purple
 sdk: docker
 app_port: 8000
 pinned: false
+
 ---
 
 # Finverse — AI-Powered Stock Market Intelligence
